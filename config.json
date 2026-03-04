@@ -1,0 +1,7 @@
+{
+    "min_discount": 60,
+    "check_interval_minutes": 15,
+    "use_custom_popup": true,
+    "only_specials": true
+
+}
